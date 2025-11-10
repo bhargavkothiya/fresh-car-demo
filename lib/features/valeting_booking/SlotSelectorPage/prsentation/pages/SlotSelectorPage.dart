@@ -89,7 +89,7 @@ class _SlotSelectionPageState extends State<SlotSelectionPage> {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text(
-                  "Choose your valeter:",
+                  "Choose your valeter Bhargav:",
                   style: AppTypography.titleLarge.copyWith(fontSize: 20),
                 ),
               ],
